@@ -779,3 +779,34 @@ phoneReady.then(() => {
   const m = location.hash.match(/^#app\/([\w-]+)/);
   if (m && byId[m[1]]) setTimeout(() => launch(m[1]), 400);
 });
+
+/* ------------------------------------------------------------------ VISITS */
+// Counts each browser once per period (all time, ISO week, month, in UTC) on
+// Abacus, a free counter API that needs no account. Local previews only read.
+(() => {
+  const el = $("#visits");
+  if (!el || !window.fetch) return;
+  const API = "https://abacus.jasoncameron.dev";
+  const NS = "kp-portfolio-x7q2";
+  const local = location.protocol === "file:" || /^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(location.hostname);
+  const now = new Date();
+  const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
+  const week = Math.ceil(((d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7);
+  const two = (n) => String(n).padStart(2, "0");
+  const keys = ["total", `w-${d.getUTCFullYear()}-${two(week)}`, `m-${now.getUTCFullYear()}-${two(now.getUTCMonth() + 1)}`];
+  const seen = (k) => { try { return localStorage.getItem("visit:" + k) === "1"; } catch (_) { return true; } };
+  const mark = (k) => { try { localStorage.setItem("visit:" + k, "1"); } catch (_) {} };
+  const read = (k) => {
+    const hit = !local && !seen(k);
+    return fetch(`${API}/${hit ? "hit" : "get"}/${NS}/${k}`)
+      .then((r) => (r.status === 404 ? { value: 0 } : r.ok ? r.json() : Promise.reject(r.status)))
+      .then((j) => { if (hit) mark(k); return j.value || 0; });
+  };
+  Promise.all(keys.map(read)).then(([total, wk, mo]) => {
+    if (!total) return;
+    const n = (v) => v.toLocaleString("en-US");
+    el.textContent = `${n(total)} visitor${total === 1 ? "" : "s"} · ${n(wk)} this week · ${n(mo)} this month`;
+    el.hidden = false;
+  }).catch(() => {});
+})();
