@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:04:34+00:00",
+ "updated": "2026-12-21T14:46:34+00:00",
  "jobs": [
   {
    "id": "himalayas-https-himalayas-app-companies-triads-entertainment-jobs-flutter-developer",
@@ -33,7 +33,7 @@
    "has_email": false,
    "status": "matched",
    "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": true
   },
   {
@@ -68,7 +68,7 @@
    "has_email": false,
    "status": "matched",
    "first_seen": "2026-12-16T16:57:31+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": true
   },
   {
@@ -227,6 +227,47 @@
    "digested": false
   },
   {
+   "id": "himalayas-https-himalayas-app-companies-clera-jobs-senior-mobile-engineer-3075520106",
+   "source": "himalayas",
+   "title": "Senior Mobile Engineer",
+   "company": "Clera",
+   "url": "https://himalayas.app/companies/clera/jobs/senior-mobile-engineer-3075520106?utm_source=api",
+   "apply_url": "https://himalayas.app/companies/clera/jobs/senior-mobile-engineer-3075520106?utm_source=api",
+   "location": "Worldwide",
+   "posted": "2026-12-21T00:12:00+00:00",
+   "tags": [
+    "android-engineer",
+    "cross-platform-mobile-developer",
+    "mobile-application-developer",
+    "mobile-architect",
+    "mobile-development",
+    "mobile-engineer",
+    "mobile-engineer-(android)",
+    "mobile-engineering",
+    "react-native-developer",
+    "senior"
+   ],
+   "score": 42,
+   "final": 42,
+   "reasons": [
+    "-30 react native in description, no Flutter",
+    "title +30 mobile",
+    "title +5 engineer",
+    "title +5 senior",
+    "+4 fintech",
+    "+3 app store",
+    "+3 google play",
+    "+2 fully remote",
+    "location +15 worldwide",
+    "+5 posted this week"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
    "id": "jobicy-149551",
    "source": "jobicy",
    "title": "Performance Engineer - Open Source",
@@ -350,7 +391,7 @@
    "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
    "apply_url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
    "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "posted": "2026-11-20T08:39:27+00:00",
+   "posted": "2026-12-21T01:09:21+00:00",
    "tags": [
     "any",
     "full-time",
@@ -370,7 +411,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-24T23:19:42+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -671,7 +712,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T21:38:39+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -723,7 +764,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-13T21:12:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -992,7 +1033,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -1016,7 +1057,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -1129,7 +1170,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T18:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -1216,33 +1257,6 @@
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
    "last_seen": "2026-12-16T21:58:29+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-156023",
-   "source": "jobicy",
-   "title": "Head of Customer Growth",
-   "company": "RevenueCat",
-   "url": "https://jobicy.com/jobs/156023-head-of-customer-growth",
-   "apply_url": "https://jobicy.com/jobs/156023-head-of-customer-growth",
-   "location": "EMEA,  LATAM,  Canada,  USA",
-   "posted": "2026-11-20T03:25:23+00:00",
-   "tags": [
-    "customer support & success",
-    "director",
-    "full-time"
-   ],
-   "score": 15,
-   "final": 15,
-   "reasons": [
-    "+2 fully remote",
-    "location +8 emea",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-21T11:33:00+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
    "digested": false
   },
   {
@@ -1700,7 +1714,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -1726,7 +1740,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -1805,7 +1819,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2082,7 +2096,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2165,33 +2179,6 @@
    "digested": false
   },
   {
-   "id": "wwr-pinterest-staff-software-engineer-big-data-storage",
-   "source": "wwr",
-   "title": "Staff Software Engineer, Big Data Storage",
-   "company": "Pinterest",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "location": "Anywhere in the World",
-   "posted": "2026-12-12T18:33:54+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 8,
-   "final": 8,
-   "reasons": [
-    "title +5 engineer",
-    "title +3 staff",
-    "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-149571",
    "source": "jobicy",
    "title": "Software Engineering Director",
@@ -2244,34 +2231,6 @@
    "status": "new",
    "first_seen": "2026-11-02T22:31:13+00:00",
    "last_seen": "2026-11-22T20:31:16+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-senior-customer-intelligence-manager-64301",
-   "source": "arbeitnow",
-   "title": "Senior Customer Intelligence Manager",
-   "company": "Camunda",
-   "url": "https://www.arbeitnow.com/jobs/remote-senior-customer-intelligence-manager-64301",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-customer-intelligence-manager-64301",
-   "location": "Remote · Remote",
-   "posted": "2026-11-20T21:40:15+00:00",
-   "tags": [
-    "customer success",
-    "full time"
-   ],
-   "score": 7,
-   "final": 7,
-   "reasons": [
-    "title +5 senior",
-    "+2 fully remote",
-    "location +15 worldwide",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
    "digested": false
   },
   {
@@ -2672,7 +2631,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2698,7 +2657,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2724,7 +2683,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2750,7 +2709,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2912,7 +2871,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-07T18:56:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2938,7 +2897,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -2964,7 +2923,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3041,7 +3000,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3067,7 +3026,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3124,60 +3083,6 @@
    "digested": false
   },
   {
-   "id": "wwr-reddit-senior-software-engineer-ads-1",
-   "source": "wwr",
-   "title": "Senior Software Engineer, Ads",
-   "company": "Reddit",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "apply_url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "location": "Anywhere in the World",
-   "posted": "2026-12-12T18:32:21+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 5,
-   "final": 5,
-   "reasons": [
-    "title +5 engineer",
-    "title +5 senior",
-    "-5 c++",
-    "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "wwr-coinbase-senior-data-scientist-product",
-   "source": "wwr",
-   "title": "Senior Data Scientist, Product",
-   "company": "Coinbase",
-   "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "location": "Anywhere in the World",
-   "posted": "2026-12-12T18:30:59+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 5,
-   "final": 5,
-   "reasons": [
-    "title +5 senior",
-    "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
    "id": "wwr-tailscale-senior-compensation-analyst-1",
    "source": "wwr",
    "title": "Senior Compensation Analyst",
@@ -3200,7 +3105,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-13T21:12:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3226,7 +3131,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-13T21:12:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3336,7 +3241,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3362,7 +3267,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3388,7 +3293,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3544,7 +3449,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3570,7 +3475,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3596,7 +3501,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T21:38:39+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3622,7 +3527,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T21:38:39+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3648,7 +3553,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-07T18:56:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3674,16 +3579,16 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
-   "id": "wwr-pinterest-staff-software-engineer-edge",
+   "id": "wwr-pinterest-staff-software-engineer-big-data-storage",
    "source": "wwr",
-   "title": "Staff Software Engineer, Edge",
+   "title": "Staff Software Engineer, Big Data Storage",
    "company": "Pinterest",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "location": "Anywhere in the World",
    "posted": "2026-12-12T18:33:54+00:00",
    "tags": [
@@ -3694,15 +3599,13 @@
    "reasons": [
     "title +5 engineer",
     "title +3 staff",
-    "-5 c++",
     "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
+    "-20 no mobile signal anywhere"
    ],
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3938,7 +3841,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -3964,7 +3867,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -4158,7 +4061,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-10-02T08:34:57+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -4199,7 +4102,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-02T08:34:57+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -4382,7 +4285,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-04T12:09:28+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -4718,7 +4621,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-08T13:11:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -4767,7 +4670,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-08T13:11:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -4893,7 +4796,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-10T12:15:57+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5018,7 +4921,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-13T13:57:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5043,7 +4946,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-10-13T13:57:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5143,7 +5046,7 @@
    "has_email": true,
    "status": "sent",
    "first_seen": "2026-10-14T18:13:48+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "sent_at": "2026-10-14T18:13:51+00:00",
    "sent_to_domain": "fanaticsinc.com",
    "digested": true
@@ -5195,7 +5098,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-14T18:13:48+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5499,31 +5402,6 @@
    "digested": false
   },
   {
-   "id": "jobicy-153558",
-   "source": "jobicy",
-   "title": "Staff Firmware Engineer",
-   "company": "Lunar Energy",
-   "url": "https://jobicy.com/jobs/153558-staff-firmware-engineer",
-   "apply_url": "https://jobicy.com/jobs/153558-staff-firmware-engineer",
-   "location": "UK",
-   "posted": "2026-11-20T03:10:15+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: uk)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-19T12:47:03+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-155839",
    "source": "jobicy",
    "title": "Staff Engineer - Mobile/Kotlin",
@@ -5545,7 +5423,7 @@
    "has_email": true,
    "status": "sent",
    "first_seen": "2026-10-19T19:34:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "sent_at": "2026-10-19T19:34:08+00:00",
    "sent_to_domain": "fanaticsinc.com",
    "digested": true
@@ -5572,7 +5450,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-10-19T19:34:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5597,7 +5475,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-10-19T19:34:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5622,32 +5500,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-10-19T19:34:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-155830",
-   "source": "jobicy",
-   "title": "Senior Account Executive - Brazil",
-   "company": "Fastly",
-   "url": "https://jobicy.com/jobs/155830-senior-account-executive-brazil",
-   "apply_url": "https://jobicy.com/jobs/155830-senior-account-executive-brazil",
-   "location": "Brazil",
-   "posted": "2026-11-19T03:05:03+00:00",
-   "tags": [
-    "director",
-    "full-time",
-    "sales"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'account executive' in title"
-   ],
-   "has_email": true,
-   "status": "new",
-   "first_seen": "2026-10-19T19:34:05+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5674,81 +5527,6 @@
    "first_seen": "2026-10-20T11:17:11+00:00",
    "last_seen": "2026-11-25T22:52:17+00:00",
    "digested": true
-  },
-  {
-   "id": "jobicy-151131",
-   "source": "jobicy",
-   "title": "Senior UICC/eUICC/eSIM Engineer",
-   "company": "emnify",
-   "url": "https://jobicy.com/jobs/151131-senior-uicc-euicc-esim-engineer",
-   "apply_url": "https://jobicy.com/jobs/151131-senior-uicc-euicc-esim-engineer",
-   "location": "Austria,  Germany,  Poland,  Switzerland",
-   "posted": "2026-11-21T03:05:25+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: austria,  germany,  poland,  switzerland)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-20T11:17:11+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-155863",
-   "source": "jobicy",
-   "title": "Staff Software Engineer - Next-Gen",
-   "company": "NetDocuments",
-   "url": "https://jobicy.com/jobs/155863-staff-software-engineer-next-gen",
-   "apply_url": "https://jobicy.com/jobs/155863-staff-software-engineer-next-gen",
-   "location": "USA",
-   "posted": "2026-11-19T03:10:17+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": true,
-   "status": "new",
-   "first_seen": "2026-10-20T11:17:11+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-153673",
-   "source": "jobicy",
-   "title": "Enterprise Account Executive",
-   "company": "Zip",
-   "url": "https://jobicy.com/jobs/153673-enterprise-account-executive-13",
-   "apply_url": "https://jobicy.com/jobs/153673-enterprise-account-executive-13",
-   "location": "Germany",
-   "posted": "2026-11-21T03:05:23+00:00",
-   "tags": [
-    "director",
-    "full-time",
-    "sales"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'account executive' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-20T11:17:11+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
   },
   {
    "id": "jobicy-146757",
@@ -5804,56 +5582,6 @@
    "digested": false
   },
   {
-   "id": "jobicy-156098",
-   "source": "jobicy",
-   "title": "Applied AI Engineer",
-   "company": "Future PLC",
-   "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
-   "apply_url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
-   "location": "USA",
-   "posted": "2026-11-21T03:10:26+00:00",
-   "tags": [
-    "any",
-    "full-time",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-21T11:33:00+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-155971",
-   "source": "jobicy",
-   "title": "Lead Data Scientist",
-   "company": "Life360",
-   "url": "https://jobicy.com/jobs/155971-lead-data-scientist-2",
-   "apply_url": "https://jobicy.com/jobs/155971-lead-data-scientist-2",
-   "location": "Canada,  USA",
-   "posted": "2026-11-20T03:20:10+00:00",
-   "tags": [
-    "data science & analytics",
-    "full-time",
-    "senior"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: canada,  usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-21T11:33:00+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-156020",
    "source": "jobicy",
    "title": "Head of Sales",
@@ -5861,7 +5589,7 @@
    "url": "https://jobicy.com/jobs/156020-head-of-sales-2",
    "apply_url": "https://jobicy.com/jobs/156020-head-of-sales-2",
    "location": "EMEA,  LATAM,  Canada,  USA",
-   "posted": "2026-11-20T03:30:28+00:00",
+   "posted": "2026-12-21T01:07:51+00:00",
    "tags": [
     "director",
     "full-time",
@@ -5875,7 +5603,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-21T11:33:00+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5886,7 +5614,7 @@
    "url": "https://jobicy.com/jobs/156015-director-intellectual-property",
    "apply_url": "https://jobicy.com/jobs/156015-director-intellectual-property",
    "location": "USA",
-   "posted": "2026-11-20T03:25:18+00:00",
+   "posted": "2026-12-21T01:07:50+00:00",
    "tags": [
     "director",
     "full-time",
@@ -5900,7 +5628,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-21T11:33:00+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5911,7 +5639,7 @@
    "url": "https://jobicy.com/jobs/155974-principal-product-manager-identity-trust",
    "apply_url": "https://jobicy.com/jobs/155974-principal-product-manager-identity-trust",
    "location": "USA",
-   "posted": "2026-11-20T03:20:14+00:00",
+   "posted": "2026-12-21T01:07:21+00:00",
    "tags": [
     "full-time",
     "product & operations",
@@ -5925,7 +5653,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-10-21T11:33:00+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -5954,31 +5682,6 @@
    "digested": false
   },
   {
-   "id": "jobicy-156122",
-   "source": "jobicy",
-   "title": "Engineering Manager",
-   "company": "Monzo",
-   "url": "https://jobicy.com/jobs/156122-engineering-manager-10",
-   "apply_url": "https://jobicy.com/jobs/156122-engineering-manager-10",
-   "location": "UK",
-   "posted": "2026-11-21T03:15:28+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: uk)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-21T18:18:41+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-151197",
    "source": "jobicy",
    "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
@@ -6001,56 +5704,6 @@
    "status": "new",
    "first_seen": "2026-10-22T11:33:21+00:00",
    "last_seen": "2026-11-29T21:31:00+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-156203",
-   "source": "jobicy",
-   "title": "Senior Director, Analytics and Data Science, Core Product & Growth",
-   "company": "Life360",
-   "url": "https://jobicy.com/jobs/156203-senior-director-analytics-and-data-science-core-product-growth",
-   "apply_url": "https://jobicy.com/jobs/156203-senior-director-analytics-and-data-science-core-product-growth",
-   "location": "Canada,  USA",
-   "posted": "2026-11-21T03:20:17+00:00",
-   "tags": [
-    "data science & analytics",
-    "director",
-    "full-time"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: canada,  usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-22T11:33:21+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-156212",
-   "source": "jobicy",
-   "title": "Senior Product Designer II, Revenue Experimentation",
-   "company": "Life360",
-   "url": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation",
-   "apply_url": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation",
-   "location": "Canada,  USA",
-   "posted": "2026-11-21T03:20:07+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "web, ui & ux design"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'designer' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-22T11:33:21+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
    "digested": false
   },
   {
@@ -7698,31 +7351,6 @@
    "digested": false
   },
   {
-   "id": "wwr-gitlab-backend-engineer-knowledge-graph",
-   "source": "wwr",
-   "title": "Backend Engineer, Knowledge Graph",
-   "company": "GitLab",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
-   "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
-   "location": "Anywhere in the World",
-   "posted": "2026-10-31T07:31:02+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "title +5 engineer",
-    "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-10-31T12:00:52+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-158316",
    "source": "jobicy",
    "title": "Mobile Growth Manager",
@@ -8778,7 +8406,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-07T12:46:47+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -10039,7 +9667,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -10355,68 +9983,6 @@
    "digested": false
   },
   {
-   "id": "himalayas-https-himalayas-app-companies-tiko-org-jobs-mobile-engineering-team-lead-3336828",
-   "source": "himalayas",
-   "title": "Mobile Engineering Team Lead",
-   "company": "Tiko",
-   "url": "https://himalayas.app/companies/tiko-org/jobs/mobile-engineering-team-lead-3336828580?utm_source=api",
-   "apply_url": "https://himalayas.app/companies/tiko-org/jobs/mobile-engineering-team-lead-3336828580?utm_source=api",
-   "location": "Kenya, Portugal, South Africa",
-   "posted": "2026-11-19T17:06:32+00:00",
-   "tags": [
-    "lead-mobile-engineer",
-    "manager",
-    "mobile-app-development-lead",
-    "mobile-application-developer",
-    "mobile-development-lead",
-    "mobile-engineering-lead",
-    "mobile-engineering-leadership",
-    "mobile-engineering-manager",
-    "mobile-engineering-team-lead",
-    "mobile-software-engineer",
-    "mobile-software-engineer-lead",
-    "mobile-tech-lead",
-    "software-engineering-team-lead"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: kenya, portugal, south africa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "himalayas-https-himalayas-app-companies-inpost-jobs-staff-software-engineer-in-test-mobile",
-   "source": "himalayas",
-   "title": "Staff Software Engineer in Test - mobile (m/f/n)",
-   "company": "InPost",
-   "url": "https://himalayas.app/companies/inpost/jobs/staff-software-engineer-in-test-mobile-m-f-n?utm_source=api",
-   "apply_url": "https://himalayas.app/companies/inpost/jobs/staff-software-engineer-in-test-mobile-m-f-n?utm_source=api",
-   "location": "Poland",
-   "posted": "2026-11-19T16:54:01+00:00",
-   "tags": [
-    "automation-testing",
-    "mobile-test-automation-engineer",
-    "quality-engineer",
-    "senior",
-    "software-engineer-in-test"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: poland)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
    "id": "himalayas-https-himalayas-app-companies-iesf-ag-jobs-mid-senior-mobile-engineer-ios-or-and",
    "source": "himalayas",
    "title": "Mid-Senior Mobile Engineer (iOS or Android)",
@@ -10504,7 +10070,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -10536,7 +10102,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -10717,7 +10283,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-12T14:57:22+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -11629,31 +11195,6 @@
    "digested": false
   },
   {
-   "id": "jobicy-162205",
-   "source": "jobicy",
-   "title": "Senior Product Designer (Engagement)",
-   "company": "NerdWallet",
-   "url": "https://jobicy.com/jobs/162205-senior-product-designer-engagement",
-   "apply_url": "https://jobicy.com/jobs/162205-senior-product-designer-engagement",
-   "location": "USA",
-   "posted": "2026-11-14T14:22:56+00:00",
-   "tags": [
-    "director",
-    "full-time",
-    "web, ui & ux design"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'designer' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-14T18:54:23+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-162166",
    "source": "jobicy",
    "title": "Senior Programmatic Trader (m/f/d)",
@@ -12234,7 +11775,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-16T15:26:54+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -12361,32 +11902,6 @@
    "status": "new",
    "first_seen": "2026-11-17T15:48:27+00:00",
    "last_seen": "2026-12-10T04:48:23+00:00",
-   "digested": false
-  },
-  {
-   "id": "himalayas-https-himalayas-app-companies-bjak-jobs-ai-phone-head-of-android-aosp-6274886802",
-   "source": "himalayas",
-   "title": "AI Phone - Head of Android / AOSP",
-   "company": "Bjak",
-   "url": "https://himalayas.app/companies/bjak/jobs/ai-phone-head-of-android-aosp-6274886802?utm_source=api",
-   "apply_url": "https://himalayas.app/companies/bjak/jobs/ai-phone-head-of-android-aosp-6274886802?utm_source=api",
-   "location": "United States",
-   "posted": "2026-11-05T03:24:52+00:00",
-   "tags": [
-    "android-engineering-lead",
-    "android-lead",
-    "android-team-lead",
-    "director"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: united states)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-17T15:48:27+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
    "digested": false
   },
   {
@@ -12781,52 +12296,6 @@
    "digested": false
   },
   {
-   "id": "wwr-side-freelance-game-tester-ps5",
-   "source": "wwr",
-   "title": "Freelance Game Tester (PS5)",
-   "company": "Side",
-   "url": "https://weworkremotely.com/remote-jobs/side-freelance-game-tester-ps5",
-   "apply_url": "https://weworkremotely.com/remote-jobs/side-freelance-game-tester-ps5",
-   "location": "Asia Only",
-   "posted": "2026-11-18T11:31:15+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'game' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-18T15:27:45+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "wwr-sezzle-senior-software-engineer-turkey",
-   "source": "wwr",
-   "title": "Senior Software Engineer (Turkey)",
-   "company": "Sezzle",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-turkey",
-   "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-turkey",
-   "location": "EMEA Only",
-   "posted": "2026-11-18T11:31:13+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: restricted: 'living in'"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-18T15:27:45+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
    "id": "wwr-cato-networks-noc-engineer",
    "source": "wwr",
    "title": "NOC Engineer",
@@ -12987,7 +12456,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-18T21:39:58+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13012,82 +12481,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-18T21:39:58+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163145",
-   "source": "jobicy",
-   "title": "Senior Manager, Sales Development",
-   "company": "Legion",
-   "url": "https://jobicy.com/jobs/163145-senior-manager-sales-development-2",
-   "apply_url": "https://jobicy.com/jobs/163145-senior-manager-sales-development-2",
-   "location": "USA",
-   "posted": "2026-11-18T13:58:13+00:00",
-   "tags": [
-    "director",
-    "full-time",
-    "sales"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'sales' in title"
-   ],
-   "has_email": true,
-   "status": "new",
-   "first_seen": "2026-11-18T21:39:58+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163144",
-   "source": "jobicy",
-   "title": "Commercial Counsel, Advertising",
-   "company": "Life360",
-   "url": "https://jobicy.com/jobs/163144-commercial-counsel-advertising",
-   "apply_url": "https://jobicy.com/jobs/163144-commercial-counsel-advertising",
-   "location": "USA",
-   "posted": "2026-11-18T13:57:57+00:00",
-   "tags": [
-    "any",
-    "full-time",
-    "legal & compliance"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-18T21:39:58+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163139",
-   "source": "jobicy",
-   "title": "Associate Legal Counsel, IP & Technology",
-   "company": "Life360",
-   "url": "https://jobicy.com/jobs/163139-associate-legal-counsel-ip-technology",
-   "apply_url": "https://jobicy.com/jobs/163139-associate-legal-counsel-ip-technology",
-   "location": "USA",
-   "posted": "2026-11-18T13:57:29+00:00",
-   "tags": [
-    "full-time",
-    "legal & compliance",
-    "senior"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-18T21:39:58+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13137,7 +12531,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-18T21:39:58+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13237,7 +12631,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13262,7 +12656,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13287,7 +12681,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13312,7 +12706,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13337,7 +12731,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13362,7 +12756,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13387,7 +12781,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13412,7 +12806,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13437,7 +12831,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13462,32 +12856,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163197",
-   "source": "jobicy",
-   "title": "Senior Full Stack Engineer (Backend-oriented), Growth - Platform",
-   "company": "CookUnity",
-   "url": "https://jobicy.com/jobs/163197-senior-full-stack-engineer-backend-oriented-growth-platform",
-   "apply_url": "https://jobicy.com/jobs/163197-senior-full-stack-engineer-backend-oriented-growth-platform",
-   "location": "LATAM",
-   "posted": "2026-11-18T19:45:08+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: latam)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-19T15:33:51+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13586,7 +12955,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T21:55:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -13744,32 +13113,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-19T21:55:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "wwr-dropbox-backend-product-software-engineer-1",
-   "source": "wwr",
-   "title": "Backend Product Software Engineer",
-   "company": "Dropbox",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
-   "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
-   "location": "Anywhere in the World",
-   "posted": "2026-10-31T07:31:12+00:00",
-   "tags": [
-    "back-end programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "title +5 engineer",
-    "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-19T21:55:24+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14080,7 +13424,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14140,7 +13484,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14172,7 +13516,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14203,32 +13547,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163520",
-   "source": "jobicy",
-   "title": "Lead Machine Learning Scientist, Customer Operations",
-   "company": "Monzo",
-   "url": "https://jobicy.com/jobs/163520-lead-machine-learning-scientist-customer-operations-2",
-   "apply_url": "https://jobicy.com/jobs/163520-lead-machine-learning-scientist-customer-operations-2",
-   "location": "UK",
-   "posted": "2026-11-20T09:34:09+00:00",
-   "tags": [
-    "data science & analytics",
-    "part-time",
-    "senior"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: uk)"
-   ],
-   "has_email": true,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14239,7 +13558,7 @@
    "url": "https://jobicy.com/jobs/163493-sr-manager-of-it-operations",
    "apply_url": "https://jobicy.com/jobs/163493-sr-manager-of-it-operations",
    "location": "USA",
-   "posted": "2026-11-20T09:30:55+00:00",
+   "posted": "2026-12-21T01:10:14+00:00",
    "tags": [
     "devops & infrastructure",
     "director",
@@ -14253,7 +13572,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14264,7 +13583,7 @@
    "url": "https://jobicy.com/jobs/163489-manager-organic-social",
    "apply_url": "https://jobicy.com/jobs/163489-manager-organic-social",
    "location": "USA",
-   "posted": "2026-11-20T09:29:54+00:00",
+   "posted": "2026-12-21T01:10:30+00:00",
    "tags": [
     "full-time",
     "marketing & sales",
@@ -14278,32 +13597,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163473",
-   "source": "jobicy",
-   "title": "Product Designer",
-   "company": "Phantom",
-   "url": "https://jobicy.com/jobs/163473-product-designer-6",
-   "apply_url": "https://jobicy.com/jobs/163473-product-designer-6",
-   "location": "USA",
-   "posted": "2026-11-20T09:29:05+00:00",
-   "tags": [
-    "any",
-    "full-time",
-    "web, ui & ux design"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'designer' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14314,7 +13608,7 @@
    "url": "https://jobicy.com/jobs/163463-technical-support-engineer-spanish-bilingual-6-month-contract-remote",
    "apply_url": "https://jobicy.com/jobs/163463-technical-support-engineer-spanish-bilingual-6-month-contract-remote",
    "location": "USA",
-   "posted": "2026-11-20T09:27:02+00:00",
+   "posted": "2026-12-21T01:09:30+00:00",
    "tags": [
     "any",
     "contract",
@@ -14328,7 +13622,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14339,7 +13633,7 @@
    "url": "https://jobicy.com/jobs/163458-android-software-engineer",
    "apply_url": "https://jobicy.com/jobs/163458-android-software-engineer",
    "location": "Germany",
-   "posted": "2026-11-20T08:39:49+00:00",
+   "posted": "2026-12-21T01:09:26+00:00",
    "tags": [
     "any",
     "full-time",
@@ -14353,7 +13647,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-26T22:41:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14364,7 +13658,7 @@
    "url": "https://jobicy.com/jobs/163455-ios-developer",
    "apply_url": "https://jobicy.com/jobs/163455-ios-developer",
    "location": "Germany",
-   "posted": "2026-11-20T08:39:31+00:00",
+   "posted": "2026-12-21T01:09:22+00:00",
    "tags": [
     "any",
     "full-time",
@@ -14378,7 +13672,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14389,7 +13683,7 @@
    "url": "https://jobicy.com/jobs/163435-android-engineer-2",
    "apply_url": "https://jobicy.com/jobs/163435-android-engineer-2",
    "location": "USA",
-   "posted": "2026-11-20T08:26:02+00:00",
+   "posted": "2026-12-21T01:08:52+00:00",
    "tags": [
     "any",
     "full-time",
@@ -14403,32 +13697,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-26T22:41:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163422",
-   "source": "jobicy",
-   "title": "Senior Software Engineer: Assets",
-   "company": "Consensys",
-   "url": "https://jobicy.com/jobs/163422-senior-software-engineer-assets",
-   "apply_url": "https://jobicy.com/jobs/163422-senior-software-engineer-assets",
-   "location": "USA",
-   "posted": "2026-11-20T08:23:31+00:00",
-   "tags": [
-    "full-time",
-    "senior",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14439,7 +13708,7 @@
    "url": "https://jobicy.com/jobs/163407-adobe-multi-solution-architect-firefly-genstudio-commerce-advertising",
    "apply_url": "https://jobicy.com/jobs/163407-adobe-multi-solution-architect-firefly-genstudio-commerce-advertising",
    "location": "Brazil",
-   "posted": "2026-11-20T06:28:41+00:00",
+   "posted": "2026-12-21T01:09:00+00:00",
    "tags": [
     "full-time",
     "senior",
@@ -14453,7 +13722,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14464,7 +13733,7 @@
    "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
    "apply_url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
    "location": "APAC",
-   "posted": "2026-11-20T09:39:20+00:00",
+   "posted": "2026-12-21T01:11:03+00:00",
    "tags": [
     "any",
     "full-time",
@@ -14478,89 +13747,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-26T22:41:34+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-senior-financial-risk-manager-zurich-194696",
-   "source": "arbeitnow",
-   "title": "Senior Financial Risk Manager",
-   "company": "Coopers Group AG",
-   "url": "https://www.arbeitnow.com/jobs/senior-financial-risk-manager-zurich-194696",
-   "apply_url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-financial-risk-manager-zurich-194696",
-   "location": "Zürich · Remote",
-   "posted": "2026-11-20T12:00:43+00:00",
-   "tags": [
-    "befristeter arbeitsvertrag",
-    "compliance",
-    "contract",
-    "remote",
-    "security",
-    "teamleitung"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: zürich · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-solution-architect-customer-touchpoints-cloud-transformation-zurich-83687",
-   "source": "arbeitnow",
-   "title": "Solution Architect Customer Touchpoints & Cloud Transformation",
-   "company": "Coopers Group AG",
-   "url": "https://www.arbeitnow.com/jobs/solution-architect-customer-touchpoints-cloud-transformation-zurich-83687",
-   "apply_url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/solution-architect-customer-touchpoints-cloud-transformation-zurich-83687",
-   "location": "Zürich · Remote",
-   "posted": "2026-11-20T10:01:30+00:00",
-   "tags": [
-    "berufserfahren",
-    "remote",
-    "software development",
-    "trainee-programm",
-    "traineeship"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: zürich · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-sachbearbeiterin-operations-backoffice-support-basel-314974",
-   "source": "arbeitnow",
-   "title": "Sachbearbeiter:in Operations / Backoffice Support",
-   "company": "Coopers Group AG",
-   "url": "https://www.arbeitnow.com/jobs/sachbearbeiterin-operations-backoffice-support-basel-314974",
-   "apply_url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/sachbearbeiterin-operations-backoffice-support-basel-314974",
-   "location": "Basel · Remote",
-   "posted": "2026-11-20T09:30:54+00:00",
-   "tags": [
-    "befristeter arbeitsvertrag",
-    "berufseinstieg",
-    "contract",
-    "finance",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: basel · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14643,32 +13830,6 @@
    "status": "new",
    "first_seen": "2026-11-20T15:12:59+00:00",
    "last_seen": "2026-11-21T20:18:36+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-business-partner-dach-paris-15979",
-   "source": "arbeitnow",
-   "title": "Business Partner - DACH",
-   "company": "Continuity",
-   "url": "https://www.arbeitnow.com/jobs/business-partner-dach-paris-15979",
-   "apply_url": "https://www.arbeitnow.fr/jobs/companies/continuity/business-partner-dach-paris-15979",
-   "location": "Paris · Remote",
-   "posted": "2026-11-20T15:00:54+00:00",
-   "tags": [
-    "customer service",
-    "permanent employment",
-    "professional / experienced",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: paris · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T15:12:59+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
    "digested": false
   },
   {
@@ -14890,31 +14051,6 @@
    "digested": false
   },
   {
-   "id": "jobicy-163581",
-   "source": "jobicy",
-   "title": "Sr. Product Manager, Shopping Experience",
-   "company": "CookUnity",
-   "url": "https://jobicy.com/jobs/163581-sr-product-manager-shopping-experience",
-   "apply_url": "https://jobicy.com/jobs/163581-sr-product-manager-shopping-experience",
-   "location": "Argentina",
-   "posted": "2026-11-20T17:24:41+00:00",
-   "tags": [
-    "full-time",
-    "product & operations",
-    "senior"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'product manager' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
    "id": "jobicy-163570",
    "source": "jobicy",
    "title": "Staff Software Engineer, eCommerce",
@@ -14922,7 +14058,7 @@
    "url": "https://jobicy.com/jobs/163570-staff-software-engineer-ecommerce",
    "apply_url": "https://jobicy.com/jobs/163570-staff-software-engineer-ecommerce",
    "location": "USA",
-   "posted": "2026-11-20T16:45:35+00:00",
+   "posted": "2026-12-21T01:11:16+00:00",
    "tags": [
     "full-time",
     "senior",
@@ -14936,57 +14072,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163568",
-   "source": "jobicy",
-   "title": "Field CTO, Media & Entertainment AI Infrastructure",
-   "company": "Nebius",
-   "url": "https://jobicy.com/jobs/163568-field-cto-media-entertainment-ai-infrastructure",
-   "apply_url": "https://jobicy.com/jobs/163568-field-cto-media-entertainment-ai-infrastructure",
-   "location": "USA",
-   "posted": "2026-11-20T16:44:58+00:00",
-   "tags": [
-    "devops & infrastructure",
-    "director",
-    "full-time"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163567",
-   "source": "jobicy",
-   "title": "Software Engineer, Dash",
-   "company": "Liftoff",
-   "url": "https://jobicy.com/jobs/163567-software-engineer-dash",
-   "apply_url": "https://jobicy.com/jobs/163567-software-engineer-dash",
-   "location": "USA",
-   "posted": "2026-11-20T16:44:55+00:00",
-   "tags": [
-    "any",
-    "full-time",
-    "software engineering"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -14997,7 +14083,7 @@
    "url": "https://jobicy.com/jobs/163564-field-hardware-engineer",
    "apply_url": "https://jobicy.com/jobs/163564-field-hardware-engineer",
    "location": "USA",
-   "posted": "2026-11-20T16:44:30+00:00",
+   "posted": "2026-12-21T01:11:14+00:00",
    "tags": [
     "any",
     "full-time",
@@ -15011,7 +14097,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -15022,7 +14108,7 @@
    "url": "https://jobicy.com/jobs/163563-senior-analyst-financial-reporting",
    "apply_url": "https://jobicy.com/jobs/163563-senior-analyst-financial-reporting",
    "location": "USA",
-   "posted": "2026-11-20T16:44:28+00:00",
+   "posted": "2026-12-21T01:11:13+00:00",
    "tags": [
     "director",
     "finance & accounting",
@@ -15036,7 +14122,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -15047,7 +14133,7 @@
    "url": "https://jobicy.com/jobs/163558-gtm-lead",
    "apply_url": "https://jobicy.com/jobs/163558-gtm-lead",
    "location": "USA",
-   "posted": "2026-11-20T16:44:21+00:00",
+   "posted": "2026-12-21T01:11:11+00:00",
    "tags": [
     "full-time",
     "sales",
@@ -15061,32 +14147,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163550",
-   "source": "jobicy",
-   "title": "Senior Concept Artist",
-   "company": "HyperHug",
-   "url": "https://jobicy.com/jobs/163550-senior-concept-artist",
-   "apply_url": "https://jobicy.com/jobs/163550-senior-concept-artist",
-   "location": "Cyprus",
-   "posted": "2026-11-20T14:19:33+00:00",
-   "tags": [
-    "creative & design",
-    "full-time",
-    "senior"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: cyprus)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -15097,7 +14158,7 @@
    "url": "https://jobicy.com/jobs/163545-senior-qa-engineer-6",
    "apply_url": "https://jobicy.com/jobs/163545-senior-qa-engineer-6",
    "location": "Cyprus",
-   "posted": "2026-11-20T14:19:26+00:00",
+   "posted": "2026-12-21T01:10:40+00:00",
    "tags": [
     "full-time",
     "qa & testing",
@@ -15111,355 +14172,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-24T23:19:42+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-chief-of-staff-revenue-karlsruhe-400747",
-   "source": "arbeitnow",
-   "title": "Chief of Staff, Revenue (m/f/d)",
-   "company": "Chaos",
-   "url": "https://www.arbeitnow.com/jobs/remote-chief-of-staff-revenue-karlsruhe-400747",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/chaos/remote-chief-of-staff-revenue-karlsruhe-400747",
-   "location": "Remote job · Remote",
-   "posted": "2026-11-20T21:31:25+00:00",
-   "tags": [
-    "experienced",
-    "fulltime permanent",
-    "marketing",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "title +3 staff",
-    "location +10 global",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-ui-designer-casual-games-freelance-remote-berlin-403179",
-   "source": "arbeitnow",
-   "title": "UI Designer - Casual Games (Freelance Remote)",
-   "company": "SOFTGAMES",
-   "url": "https://www.arbeitnow.com/jobs/ui-designer-casual-games-freelance-remote-berlin-403179",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/softgames/ui-designer-casual-games-freelance-remote-berlin-403179",
-   "location": "Remote job · Remote",
-   "posted": "2026-11-20T21:31:22+00:00",
-   "tags": [
-    "freelance",
-    "mid",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'designer' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-pflichtpraktikum-social-media-und-content-marketing-berlin-245714",
-   "source": "arbeitnow",
-   "title": "Pflichtpraktikum Social Media und Content Marketing (m/w/d)",
-   "company": "TRIONE",
-   "url": "https://www.arbeitnow.com/jobs/pflichtpraktikum-social-media-und-content-marketing-berlin-245714",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/trione/pflichtpraktikum-social-media-und-content-marketing-berlin-245714",
-   "location": "Berlin · Remote",
-   "posted": "2026-11-20T21:30:37+00:00",
-   "tags": [
-    "hilfstätigkeit / student",
-    "internship",
-    "praktikum",
-    "remote",
-    "social media manager"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'marketing' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-das-gesicht-unserer-brand-auf-tiktok-berlin-445866",
-   "source": "arbeitnow",
-   "title": "Das Gesicht unserer Brand auf TikTok",
-   "company": "TRIONE",
-   "url": "https://www.arbeitnow.com/jobs/das-gesicht-unserer-brand-auf-tiktok-berlin-445866",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/trione/das-gesicht-unserer-brand-auf-tiktok-berlin-445866",
-   "location": "Berlin · Remote",
-   "posted": "2026-11-20T20:30:31+00:00",
-   "tags": [
-    "hilfstätigkeit / student",
-    "internship",
-    "praktikum",
-    "remote",
-    "social media manager"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: berlin · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-senior-network-engineer-all-genders-cisco-fortinet-st-ingbert-2612",
-   "source": "arbeitnow",
-   "title": "Senior Network Engineer (all genders) – Cisco & Fortinet",
-   "company": "teccle group GmbH",
-   "url": "https://www.arbeitnow.com/jobs/remote-senior-network-engineer-all-genders-cisco-fortinet-st-ingbert-2612",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-network-engineer-all-genders-cisco-fortinet-st-ingbert-2612",
-   "location": "Homeoffice · Remote",
-   "posted": "2026-11-20T18:31:12+00:00",
-   "tags": [
-    "experienced",
-    "fulltime permanent",
-    "remote",
-    "system engineer"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: homeoffice · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-it-security-engineer-all-genders-st-ingbert-270949",
-   "source": "arbeitnow",
-   "title": "IT Security Engineer (all genders)",
-   "company": "teccle group GmbH",
-   "url": "https://www.arbeitnow.com/jobs/remote-it-security-engineer-all-genders-st-ingbert-270949",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-it-security-engineer-all-genders-st-ingbert-270949",
-   "location": "Homeoffice · Remote",
-   "posted": "2026-11-20T18:31:12+00:00",
-   "tags": [
-    "fulltime permanent",
-    "mid",
-    "remote",
-    "system engineer"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: homeoffice · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-ai-full-stack-developer-berlin-465878",
-   "source": "arbeitnow",
-   "title": "AI Full-Stack Developer (m/w/d)",
-   "company": "NEON Software Solutions",
-   "url": "https://www.arbeitnow.com/jobs/ai-full-stack-developer-berlin-465878",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/neon-software-solutions/ai-full-stack-developer-berlin-465878",
-   "location": "Berlin · Remote",
-   "posted": "2026-11-20T16:31:08+00:00",
-   "tags": [
-    "berufserfahren",
-    "remote",
-    "software development",
-    "unbefristeter arbeitsvertrag"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: berlin · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-developer-c-net-as-freelancer-all-genders-berlin-43395",
-   "source": "arbeitnow",
-   "title": "Developer C# / .NET as Freelancer (all genders)",
-   "company": "Vexcash AG",
-   "url": "https://www.arbeitnow.com/jobs/developer-c-net-as-freelancer-all-genders-berlin-43395",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/developer-c-net-as-freelancer-all-genders-berlin-43395",
-   "location": "Berlin · Remote",
-   "posted": "2026-11-20T16:31:08+00:00",
-   "tags": [
-    "freelance",
-    "freelancer / independent contractor",
-    "professional / experienced",
-    "remote",
-    "software development"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: '.net' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-product-manager-business-analyst-as-freelancer-all-genders-berlin-283084",
-   "source": "arbeitnow",
-   "title": "Product Manager/ Business Analyst As Freelancer (All Genders)",
-   "company": "Vexcash AG",
-   "url": "https://www.arbeitnow.com/jobs/product-manager-business-analyst-as-freelancer-all-genders-berlin-283084",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/product-manager-business-analyst-as-freelancer-all-genders-berlin-283084",
-   "location": "Berlin · Remote",
-   "posted": "2026-11-20T16:31:03+00:00",
-   "tags": [
-    "consulting",
-    "engineering",
-    "freelance",
-    "freelancer / independent contractor",
-    "professional / experienced",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'product manager' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-lead-java-developer-solution-architect-6-month-contract-london-186167",
-   "source": "arbeitnow",
-   "title": "Lead Java Developer / Solution Architect (6-month contract)",
-   "company": "gravity9",
-   "url": "https://www.arbeitnow.com/jobs/remote-lead-java-developer-solution-architect-6-month-contract-london-186167",
-   "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-lead-java-developer-solution-architect-6-month-contract-london-186167",
-   "location": "Remote job · Remote",
-   "posted": "2026-11-20T21:31:24+00:00",
-   "tags": [
-    "experienced",
-    "fulltime permanent",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: arbeitnow job doesn't say it's open to Nigeria"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-forward-deployed-ai-engineer-birmingham-377104",
-   "source": "arbeitnow",
-   "title": "Forward Deployed AI Engineer",
-   "company": "gravity9",
-   "url": "https://www.arbeitnow.com/jobs/remote-forward-deployed-ai-engineer-birmingham-377104",
-   "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-forward-deployed-ai-engineer-birmingham-377104",
-   "location": "Remote job · Remote",
-   "posted": "2026-11-20T21:31:24+00:00",
-   "tags": [
-    "experienced",
-    "fulltime permanent",
-    "remote",
-    "talent pool"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "title +5 engineer",
-    "+2 fully remote",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-developpeur-fullstack-confirme-h-f-c-net-angular-lyon-137469",
-   "source": "arbeitnow",
-   "title": "Développeur fullstack confirmé H/F (C#, .Net, Angular)",
-   "company": "N2JSoft",
-   "url": "https://www.arbeitnow.com/jobs/remote-developpeur-fullstack-confirme-h-f-c-net-angular-lyon-137469",
-   "apply_url": "https://www.arbeitnow.fr/jobs/companies/n2jsoft/remote-developpeur-fullstack-confirme-h-f-c-net-angular-lyon-137469",
-   "location": "Poste à distance · Remote",
-   "posted": "2026-11-20T21:31:23+00:00",
-   "tags": [
-    "fulltime permanent",
-    "mid",
-    "r&d",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: '.net' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-freelance-chargee-de-relations-clients-e-commerce-paris-491994",
-   "source": "arbeitnow",
-   "title": "(Freelance) Chargé·e de relations clients e-commerce",
-   "company": "Circles - Better Womanhood",
-   "url": "https://www.arbeitnow.com/jobs/freelance-chargee-de-relations-clients-e-commerce-paris-491994",
-   "apply_url": "https://www.arbeitnow.fr/jobs/companies/circles-better-womanhood/freelance-chargee-de-relations-clients-e-commerce-paris-491994",
-   "location": "Paris · Remote",
-   "posted": "2026-11-20T19:00:36+00:00",
-   "tags": [
-    "customer service",
-    "freelance",
-    "professionnel / expérimenté",
-    "remote",
-    "travailleur indépendant / freelance"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: paris · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -15748,29 +14461,6 @@
    "digested": false
   },
   {
-   "id": "wwr-boomi-pre-sales-sr-solutions-engineer",
-   "source": "wwr",
-   "title": "Pre Sales Sr. Solutions Engineer",
-   "company": "Boomi",
-   "url": "https://weworkremotely.com/remote-jobs/boomi-pre-sales-sr-solutions-engineer",
-   "apply_url": "https://weworkremotely.com/remote-jobs/boomi-pre-sales-sr-solutions-engineer",
-   "location": "USA Only",
-   "posted": "2026-11-20T17:01:37+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'sales' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
    "id": "wwr-freestar-engineering-manager-player-coach",
    "source": "wwr",
    "title": "Engineering Manager (Player-Coach)",
@@ -15792,29 +14482,6 @@
    "status": "new",
    "first_seen": "2026-11-20T21:37:50+00:00",
    "last_seen": "2026-12-11T06:53:01+00:00",
-   "digested": false
-  },
-  {
-   "id": "wwr-siemens-associate-energy-engineer",
-   "source": "wwr",
-   "title": "Associate Energy Engineer",
-   "company": "Siemens",
-   "url": "https://weworkremotely.com/remote-jobs/siemens-associate-energy-engineer",
-   "apply_url": "https://weworkremotely.com/remote-jobs/siemens-associate-energy-engineer",
-   "location": "USA Only",
-   "posted": "2026-11-20T17:01:32+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa only)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
    "digested": false
   },
   {
@@ -15979,29 +14646,6 @@
    "digested": false
   },
   {
-   "id": "wwr-airbnb-senior-android-engineer-app-experience-frameworks",
-   "source": "wwr",
-   "title": "Senior Android Engineer, App Experience & Frameworks",
-   "company": "Airbnb",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-android-engineer-app-experience-frameworks",
-   "apply_url": "https://weworkremotely.com/remote-jobs/airbnb-senior-android-engineer-app-experience-frameworks",
-   "location": "USA Only",
-   "posted": "2026-11-20T17:01:14+00:00",
-   "tags": [
-    "full-stack programming"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa only)"
-   ],
-   "has_email": true,
-   "status": "new",
-   "first_seen": "2026-11-20T21:37:50+00:00",
-   "last_seen": "2026-11-20T21:37:50+00:00",
-   "digested": false
-  },
-  {
    "id": "wwr-bitwarden-senior-software-engineer-self-host-orchestration",
    "source": "wwr",
    "title": "Senior Software Engineer, Self-Host Orchestration",
@@ -16132,56 +14776,6 @@
    "digested": false
   },
   {
-   "id": "jobicy-163605",
-   "source": "jobicy",
-   "title": "GPU Compute Partnerships & Commercial Operations Manager",
-   "company": "Nebius",
-   "url": "https://jobicy.com/jobs/163605-gpu-compute-partnerships-commercial-operations-manager",
-   "apply_url": "https://jobicy.com/jobs/163605-gpu-compute-partnerships-commercial-operations-manager",
-   "location": "USA",
-   "posted": "2026-11-20T19:27:04+00:00",
-   "tags": [
-    "any",
-    "full-time",
-    "product & operations"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "jobicy-163597",
-   "source": "jobicy",
-   "title": "Fixed Assets Lead",
-   "company": "Nebius",
-   "url": "https://jobicy.com/jobs/163597-fixed-assets-lead",
-   "apply_url": "https://jobicy.com/jobs/163597-fixed-assets-lead",
-   "location": "USA",
-   "posted": "2026-11-20T19:26:36+00:00",
-   "tags": [
-    "finance & accounting",
-    "full-time",
-    "senior"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: usa)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
    "id": "arbeitnow-remote-1228-it-service-manager-senior-it-service-manager-germany-183080",
    "source": "arbeitnow",
    "title": "1228 | IT Service Manager / Senior IT Service Manager",
@@ -16254,106 +14848,6 @@
    "status": "new",
    "first_seen": "2026-11-21T14:28:46+00:00",
    "last_seen": "2026-11-21T20:18:36+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-senior-product-marketing-manager-emea-383561",
-   "source": "arbeitnow",
-   "title": "Senior Product Marketing Manager - EMEA",
-   "company": "Camunda",
-   "url": "https://www.arbeitnow.com/jobs/remote-senior-product-marketing-manager-emea-383561",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-marketing-manager-emea-383561",
-   "location": "Remote · Remote",
-   "posted": "2026-11-20T21:40:15+00:00",
-   "tags": [
-    "full time",
-    "marketing"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'marketing' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-enterprise-account-executive-iii-na-104865",
-   "source": "arbeitnow",
-   "title": "Enterprise Account Executive III - NA",
-   "company": "Camunda",
-   "url": "https://www.arbeitnow.com/jobs/remote-enterprise-account-executive-iii-na-104865",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-na-104865",
-   "location": "Remote · Remote",
-   "posted": "2026-11-20T21:40:15+00:00",
-   "tags": [
-    "full time",
-    "sales"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: 'account executive' in title"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-ai-fabric-architect-51975",
-   "source": "arbeitnow",
-   "title": "AI Fabric Architect",
-   "company": "Fal Ai",
-   "url": "https://www.arbeitnow.com/jobs/remote-ai-fabric-architect-51975",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/fal-ai/remote-ai-fabric-architect-51975",
-   "location": "Remote · Remote",
-   "posted": "2026-11-20T21:40:14+00:00",
-   "tags": [
-    "engineering",
-    "full time"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: arbeitnow job doesn't say it's open to Nigeria"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
-   "digested": false
-  },
-  {
-   "id": "arbeitnow-remote-french-speaking-customer-service-agent-work-in-sofia-bulgaria-france-3389",
-   "source": "arbeitnow",
-   "title": "French Speaking Customer Service Agent - Work In Sofia, Bulgaria",
-   "company": "Patrique Mercier Recruitment Fr",
-   "url": "https://www.arbeitnow.com/jobs/remote-french-speaking-customer-service-agent-work-in-sofia-bulgaria-france-338917",
-   "apply_url": "https://www.arbeitnow.fr/jobs/companies/patrique-mercier-recruitment-fr/remote-french-speaking-customer-service-agent-work-in-sofia-bulgaria-france-338917",
-   "location": "France · Remote",
-   "posted": "2026-11-21T02:20:19+00:00",
-   "tags": [
-    "bulgaria",
-    "consumer services",
-    "customer service",
-    "entry",
-    "full time",
-    "remote"
-   ],
-   "score": 0,
-   "final": 0,
-   "reasons": [
-    "excluded: not open to Nigeria (location: france · remote)"
-   ],
-   "has_email": false,
-   "status": "new",
-   "first_seen": "2026-11-21T14:28:46+00:00",
-   "last_seen": "2026-11-21T14:28:46+00:00",
    "digested": false
   },
   {
@@ -19349,7 +17843,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-23T17:50:38+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -22822,7 +21316,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-25T17:00:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -27543,7 +26037,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-28T15:20:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -30060,7 +28554,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -30087,7 +28581,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -31195,7 +29689,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -31241,7 +29735,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -31264,7 +29758,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-11-30T18:53:09+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -31766,7 +30260,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-01T04:20:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -31794,7 +30288,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -31829,7 +30323,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33368,7 +31862,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33391,7 +31885,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33414,7 +31908,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33437,7 +31931,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33460,7 +31954,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33483,7 +31977,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33531,7 +32025,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33556,7 +32050,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33579,7 +32073,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33604,7 +32098,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33650,7 +32144,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33698,7 +32192,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33723,7 +32217,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33746,7 +32240,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33792,7 +32286,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33815,7 +32309,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33838,7 +32332,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33885,7 +32379,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-02T01:53:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33910,7 +32404,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -33937,7 +32431,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34657,7 +33151,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34680,7 +33174,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34703,7 +33197,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34726,7 +33220,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34749,7 +33243,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34772,7 +33266,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34795,7 +33289,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34818,7 +33312,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34841,7 +33335,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -34887,7 +33381,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-02T12:04:34+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35659,7 +34153,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35682,7 +34176,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35705,7 +34199,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35752,7 +34246,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35798,7 +34292,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35821,7 +34315,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35844,7 +34338,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35867,7 +34361,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35894,7 +34388,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35917,7 +34411,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35940,7 +34434,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35963,7 +34457,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -35986,7 +34480,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36009,7 +34503,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36032,7 +34526,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-03T06:48:55+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36692,7 +35186,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36715,7 +35209,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36784,7 +35278,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36807,7 +35301,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36853,7 +35347,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36876,7 +35370,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36899,7 +35393,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36922,7 +35416,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36945,7 +35439,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-03T16:10:43+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -36995,7 +35489,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37843,7 +36337,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37866,7 +36360,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37889,7 +36383,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37912,7 +36406,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37935,7 +36429,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37958,7 +36452,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -37981,7 +36475,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38027,7 +36521,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38050,7 +36544,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38073,7 +36567,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38147,7 +36641,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38217,7 +36711,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38240,7 +36734,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38263,7 +36757,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38311,7 +36805,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38334,7 +36828,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T14:36:50+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38359,7 +36853,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T21:44:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38384,7 +36878,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-04T21:44:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38843,7 +37337,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T21:44:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38866,7 +37360,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T21:44:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38889,7 +37383,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-04T21:44:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -38937,7 +37431,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -39543,7 +38037,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -39566,7 +38060,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -39681,7 +38175,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -39704,7 +38198,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -39727,7 +38221,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -39820,7 +38314,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-05T15:26:51+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -40020,7 +38514,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T21:38:39+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -40096,7 +38590,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-05T21:38:39+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -40123,7 +38617,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-06T15:28:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41089,7 +39583,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-06T15:28:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41158,7 +39652,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-06T15:28:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41250,7 +39744,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-06T15:28:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41273,7 +39767,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-06T15:28:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41319,7 +39813,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-06T15:28:45+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41830,7 +40324,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-07T12:45:14+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -41878,7 +40372,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-07T18:56:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42550,7 +41044,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-07T18:56:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42574,7 +41068,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-07T18:56:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42625,7 +41119,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42679,7 +41173,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42702,7 +41196,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42748,7 +41242,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42771,7 +41265,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42794,7 +41288,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -42817,7 +41311,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T03:16:25+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44024,7 +42518,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44048,7 +42542,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44071,7 +42565,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44094,7 +42588,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44117,7 +42611,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44140,7 +42634,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44163,7 +42657,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-08T17:58:52+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44188,7 +42682,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T00:27:04+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44221,7 +42715,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T00:27:04+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44541,7 +43035,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T00:27:04+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44564,7 +43058,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T00:27:04+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44587,7 +43081,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T00:27:04+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44637,7 +43131,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -44662,7 +43156,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45378,7 +43872,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45424,7 +43918,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45520,7 +44014,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45543,7 +44037,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-09T20:26:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45579,7 +44073,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45606,7 +44100,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45641,7 +44135,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45674,7 +44168,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45935,7 +44429,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45958,7 +44452,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T04:48:23+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -45983,7 +44477,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46635,7 +45129,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46681,7 +45175,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46704,7 +45198,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46796,7 +45290,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46820,7 +45314,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46844,7 +45338,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46867,7 +45361,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46890,7 +45384,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46913,7 +45407,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -46936,7 +45430,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-10T22:17:21+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -47294,7 +45788,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -47319,7 +45813,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48013,7 +46507,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48036,7 +46530,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48059,7 +46553,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48082,7 +46576,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48130,7 +46624,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48155,7 +46649,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48201,7 +46695,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48228,7 +46722,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48251,7 +46745,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48274,7 +46768,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-11T23:09:19+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48307,7 +46801,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T06:51:12+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48340,7 +46834,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T06:51:12+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48651,7 +47145,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T06:51:12+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -48674,7 +47168,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T06:51:12+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49299,7 +47793,86 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T16:33:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-reddit-senior-software-engineer-ads-1",
+   "source": "wwr",
+   "title": "Senior Software Engineer, Ads",
+   "company": "Reddit",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "Anywhere in the World",
+   "posted": "2026-12-12T18:32:21+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "title +5 engineer",
+    "title +5 senior",
+    "-5 c++",
+    "location +15 anywhere in the world",
+    "-20 no mobile signal anywhere"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-12T21:55:03+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-coinbase-senior-data-scientist-product",
+   "source": "wwr",
+   "title": "Senior Data Scientist, Product",
+   "company": "Coinbase",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "Anywhere in the World",
+   "posted": "2026-12-12T18:30:59+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "title +5 senior",
+    "location +15 anywhere in the world",
+    "-20 no mobile signal anywhere"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-12T21:55:03+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-pinterest-staff-software-engineer-edge",
+   "source": "wwr",
+   "title": "Staff Software Engineer, Edge",
+   "company": "Pinterest",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "Anywhere in the World",
+   "posted": "2026-12-12T18:33:54+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "title +5 engineer",
+    "title +3 staff",
+    "-5 c++",
+    "location +15 anywhere in the world",
+    "-20 no mobile signal anywhere"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-12T21:55:03+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49424,7 +47997,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49447,7 +48020,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49470,7 +48043,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49493,7 +48066,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49512,13 +48085,12 @@
    "final": 0,
    "reasons": [
     "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
+    "-20 no mobile signal anywhere"
    ],
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49539,13 +48111,12 @@
     "title +5 senior",
     "-5 c++",
     "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
+    "-20 no mobile signal anywhere"
    ],
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49568,7 +48139,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49591,7 +48162,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -49612,13 +48183,12 @@
     "title +5 engineer",
     "-10 unity",
     "location +15 anywhere in the world",
-    "-20 no mobile signal anywhere",
-    "+5 posted this week"
+    "-20 no mobile signal anywhere"
    ],
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-12T21:55:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -50431,7 +49001,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-13T21:12:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -50477,7 +49047,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-13T21:12:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -50505,7 +49075,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-13T21:12:24+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -50605,7 +49175,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-14T04:43:30+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -50632,7 +49202,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-15T01:13:28+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -51222,7 +49792,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-15T01:13:28+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -51252,7 +49822,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-15T11:04:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -51598,7 +50168,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-15T11:04:03+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -51631,7 +50201,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -51656,7 +50226,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -52279,7 +50849,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -52302,7 +50872,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -52325,7 +50895,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -52348,7 +50918,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -52394,7 +50964,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -52417,7 +50987,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T02:08:06+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -53366,7 +51936,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T16:57:31+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -53389,7 +51959,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T16:57:31+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -53464,7 +52034,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-16T21:58:29+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -53923,7 +52493,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T12:44:29+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -53969,7 +52539,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T12:44:29+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -53992,7 +52562,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T12:44:29+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54021,7 +52591,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T18:45:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54054,7 +52624,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T18:45:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54085,7 +52655,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T18:45:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54616,7 +53186,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T18:45:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54639,7 +53209,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T18:45:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54662,7 +53232,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-17T18:45:13+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -54701,7 +53271,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-18T12:23:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -55457,7 +54027,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-18T12:23:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -55480,7 +54050,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-18T12:23:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -55503,7 +54073,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-18T12:23:05+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -55653,7 +54223,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-18T18:30:42+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -55728,7 +54298,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-18T18:30:42+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56188,7 +54758,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56263,7 +54833,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56809,7 +55379,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56832,7 +55402,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56855,7 +55425,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56878,7 +55448,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56901,7 +55471,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56924,7 +55494,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T11:46:01+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56949,7 +55519,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56974,7 +55544,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -56999,7 +55569,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57024,7 +55594,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57049,7 +55619,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57074,7 +55644,7 @@
    "has_email": true,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57099,7 +55669,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57299,7 +55869,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-19T17:58:35+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57341,7 +55911,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57375,7 +55945,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57400,7 +55970,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57425,7 +55995,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57450,7 +56020,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57475,7 +56045,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57500,7 +56070,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57525,7 +56095,7 @@
    "has_email": false,
    "status": "new",
    "first_seen": "2026-12-20T11:53:49+00:00",
-   "last_seen": "2026-12-20T18:04:34+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   },
   {
@@ -57988,6 +56558,592 @@
    "status": "new",
    "first_seen": "2026-12-20T18:04:34+00:00",
    "last_seen": "2026-12-20T18:04:34+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170298",
+   "source": "jobicy",
+   "title": "Senior Product Designer",
+   "company": "Phantom",
+   "url": "https://jobicy.com/jobs/170298-senior-product-designer-26",
+   "apply_url": "https://jobicy.com/jobs/170298-senior-product-designer-26",
+   "location": "USA",
+   "posted": "2026-12-21T10:49:49+00:00",
+   "tags": [
+    "full-time",
+    "senior",
+    "web, ui & ux design"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: 'designer' in title"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170286",
+   "source": "jobicy",
+   "title": "Staff Software Engineer - M365",
+   "company": "NetDocuments",
+   "url": "https://jobicy.com/jobs/170286-staff-software-engineer-m365",
+   "apply_url": "https://jobicy.com/jobs/170286-staff-software-engineer-m365",
+   "location": "USA",
+   "posted": "2026-12-21T10:46:58+00:00",
+   "tags": [
+    "full-time",
+    "senior",
+    "software engineering"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: usa)"
+   ],
+   "has_email": true,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170279",
+   "source": "jobicy",
+   "title": "English to Swedish Multimedia Content Reviewer (Apps & Games SME)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/170279-english-to-swedish-multimedia-content-reviewer-apps-games-sme",
+   "apply_url": "https://jobicy.com/jobs/170279-english-to-swedish-multimedia-content-reviewer-apps-games-sme",
+   "location": "Sweden",
+   "posted": "2026-12-21T10:45:20+00:00",
+   "tags": [
+    "any",
+    "content & editorial",
+    "contract"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: sweden)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170257",
+   "source": "jobicy",
+   "title": "Senior Weapon Concept Artist",
+   "company": "HyperHug",
+   "url": "https://jobicy.com/jobs/170257-senior-weapon-concept-artist",
+   "apply_url": "https://jobicy.com/jobs/170257-senior-weapon-concept-artist",
+   "location": "Cyprus",
+   "posted": "2026-12-21T10:41:32+00:00",
+   "tags": [
+    "creative & design",
+    "full-time",
+    "senior"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: cyprus)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170254",
+   "source": "jobicy",
+   "title": "Product Owner - Contractor",
+   "company": "Beyond Sports",
+   "url": "https://jobicy.com/jobs/170254-product-owner-contractor",
+   "apply_url": "https://jobicy.com/jobs/170254-product-owner-contractor",
+   "location": "Hungary",
+   "posted": "2026-12-21T10:40:45+00:00",
+   "tags": [
+    "contract",
+    "product & operations",
+    "senior"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: hungary)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170246",
+   "source": "jobicy",
+   "title": "Sr. Product Manager, Shopping Experience",
+   "company": "CookUnity",
+   "url": "https://jobicy.com/jobs/170246-sr-product-manager-shopping-experience-2",
+   "apply_url": "https://jobicy.com/jobs/170246-sr-product-manager-shopping-experience-2",
+   "location": "USA",
+   "posted": "2026-12-21T10:35:56+00:00",
+   "tags": [
+    "full-time",
+    "product & operations",
+    "senior"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: 'product manager' in title"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "jobicy-170222",
+   "source": "jobicy",
+   "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
+   "company": "Prove",
+   "url": "https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer",
+   "apply_url": "https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer",
+   "location": "USA",
+   "posted": "2026-12-21T10:33:08+00:00",
+   "tags": [
+    "devops & infrastructure",
+    "director",
+    "full-time"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: usa)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-senior-crm-manager-berlin-330313",
+   "source": "arbeitnow",
+   "title": "Senior CRM Manager (m/w/d)",
+   "company": "A-LEVEL",
+   "url": "https://www.arbeitnow.com/jobs/senior-crm-manager-berlin-330313",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-crm-manager-berlin-330313",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T14:31:04+00:00",
+   "tags": [
+    "crm",
+    "direct marketing",
+    "remote",
+    "teamleitung",
+    "unbefristeter arbeitsvertrag"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-working-student-robot-remote-operator-munich-347964",
+   "source": "arbeitnow",
+   "title": "Working Student (f/m/x) Robot Remote Operator",
+   "company": "Magazino GmbH",
+   "url": "https://www.arbeitnow.com/jobs/working-student-robot-remote-operator-munich-347964",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
+   "location": "Munich · Remote",
+   "posted": "2026-12-21T14:31:04+00:00",
+   "tags": [
+    "automation engineering",
+    "internship",
+    "no experience required / student",
+    "remote"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: munich · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-werkstudent-robot-remote-operator-munich-256509",
+   "source": "arbeitnow",
+   "title": "Werkstudent (w/m/x) Robot Remote Operator",
+   "company": "Magazino GmbH",
+   "url": "https://www.arbeitnow.com/jobs/werkstudent-robot-remote-operator-munich-256509",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
+   "location": "Munich · Remote",
+   "posted": "2026-12-21T14:31:03+00:00",
+   "tags": [
+    "automation engineering",
+    "hilfstätigkeit / student",
+    "internship",
+    "praktikum",
+    "remote"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: munich · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+   "source": "arbeitnow",
+   "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
+   "company": "Firemetrics GmbH",
+   "url": "https://www.arbeitnow.com/jobs/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T14:31:03+00:00",
+   "tags": [
+    "data engineer",
+    "data processing",
+    "hilfstätigkeit / student",
+    "remote",
+    "werkstudent",
+    "working student"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-ai-first-marketing-lead-remote-moglich-vollzeit-kiel-150691",
+   "source": "arbeitnow",
+   "title": "AI-First Marketing Lead (m/w/d) | Remote möglich | Vollzeit",
+   "company": "MOVESELL GmbH",
+   "url": "https://www.arbeitnow.com/jobs/ai-first-marketing-lead-remote-moglich-vollzeit-kiel-150691",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/movesell-gmbh/ai-first-marketing-lead-remote-moglich-vollzeit-kiel-150691",
+   "location": "Kiel · Remote",
+   "posted": "2026-12-21T14:02:23+00:00",
+   "tags": [
+    "marketing manager",
+    "remote",
+    "teamleitung",
+    "unbefristeter arbeitsvertrag"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: 'marketing' in title"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+   "source": "arbeitnow",
+   "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
+   "company": "QMH Consulting GmbH",
+   "url": "https://www.arbeitnow.com/jobs/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T12:01:05+00:00",
+   "tags": [
+    "berufseinstieg",
+    "quality management",
+    "remote",
+    "unbefristeter arbeitsvertrag"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
+   "source": "arbeitnow",
+   "title": "ProjektmanagerIn Messe & Eventpromotion REVO GmbH · Unit REVO/VIBE ·",
+   "company": "REVO GmbH",
+   "url": "https://www.arbeitnow.com/jobs/projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/revo-gmbh/projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
+   "location": "Cologne · Remote",
+   "posted": "2026-12-21T12:01:05+00:00",
+   "tags": [
+    "befristeter arbeitsvertrag",
+    "contract",
+    "marketing and communication",
+    "remote",
+    "teamleitung"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: cologne · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+   "source": "arbeitnow",
+   "title": "Founders Associate Pflichtpraktikum (all genders)",
+   "company": "Code Gaia",
+   "url": "https://www.arbeitnow.com/jobs/founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/code-gaia/founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T10:30:38+00:00",
+   "tags": [
+    "business operations",
+    "hilfstätigkeit / student",
+    "internship",
+    "praktikum",
+    "remote"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-hr-generalist-berlin-187977",
+   "source": "arbeitnow",
+   "title": "HR Generalist",
+   "company": "Nextcloud",
+   "url": "https://www.arbeitnow.com/jobs/hr-generalist-berlin-187977",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/nextcloud/hr-generalist-berlin-187977",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T10:30:38+00:00",
+   "tags": [
+    "permanent employment (unbefristeter arbeitsvertrag)",
+    "personnel specialist",
+    "professional / experienced",
+    "remote"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-senior-it-systems-engineer-linux-berlin-226179",
+   "source": "arbeitnow",
+   "title": "Senior IT Systems Engineer (Linux)",
+   "company": "noris network AG",
+   "url": "https://www.arbeitnow.com/jobs/senior-it-systems-engineer-linux-berlin-226179",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T10:00:37+00:00",
+   "tags": [
+    "berufserfahren",
+    "remote",
+    "system and network administration",
+    "unbefristeter arbeitsvertrag"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
+   "source": "arbeitnow",
+   "title": "Verkaufsberater:in im Aussendienst – Krantechnik & Materialumschlag",
+   "company": "e-selection AG",
+   "url": "https://www.arbeitnow.com/jobs/verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/e-selection-ag/verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T09:32:03+00:00",
+   "tags": [
+    "berufserfahren",
+    "remote",
+    "sales engineer",
+    "unbefristeter arbeitsvertrag"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "arbeitnow-working-student-finance-operations-remote-in-dach-berlin-351603",
+   "source": "arbeitnow",
+   "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
+   "company": "Weflow",
+   "url": "https://www.arbeitnow.com/jobs/working-student-finance-operations-remote-in-dach-berlin-351603",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
+   "location": "Berlin · Remote",
+   "posted": "2026-12-21T09:32:01+00:00",
+   "tags": [
+    "controlling",
+    "no experience required / student",
+    "remote",
+    "working student",
+    "working student (werkstudent)"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: berlin · remote)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-thomson-reuters-director-solution-architect-marketing-ai",
+   "source": "wwr",
+   "title": "Director, Solution Architect, Marketing AI",
+   "company": "Thomson Reuters",
+   "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "USA Only",
+   "posted": "2026-12-21T12:05:00+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: 'marketing' in title"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-thomson-reuters-business-data-analyst",
+   "source": "wwr",
+   "title": "Business & Data Analyst",
+   "company": "Thomson Reuters",
+   "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-business-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-business-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "USA Only",
+   "posted": "2026-12-21T12:04:20+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: usa only)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-nvidia-senior-software-engineer-fault-tolerant-quantum-computing",
+   "source": "wwr",
+   "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+   "company": "NVIDIA",
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "USA Only",
+   "posted": "2026-12-21T12:01:44+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: usa only)"
+   ],
+   "has_email": false,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
+   "digested": false
+  },
+  {
+   "id": "wwr-act-education-corp-lead-software-engineer-data-warehouse",
+   "source": "wwr",
+   "title": "Lead Software Engineer - Data Warehouse",
+   "company": "ACT Education Corp.",
+   "url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "apply_url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "location": "USA Only",
+   "posted": "2026-12-21T11:48:00+00:00",
+   "tags": [
+    "full-stack programming"
+   ],
+   "score": 0,
+   "final": 0,
+   "reasons": [
+    "excluded: not open to Nigeria (location: usa only)"
+   ],
+   "has_email": true,
+   "status": "new",
+   "first_seen": "2026-12-21T14:46:33+00:00",
+   "last_seen": "2026-12-21T14:46:33+00:00",
    "digested": false
   }
  ]
