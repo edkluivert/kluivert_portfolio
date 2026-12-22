@@ -159,7 +159,7 @@ booted.then(async () => {
     `<span class="t-ok">[✓]</span> Production <span class="t-d">·</span> <span class="t-w">99% crash-free</span>, two enterprise apps`,
     `<span class="t-ok">[✓]</span> Reach <span class="t-d">·</span> <span class="t-w">10K+</span> installs on Yachtall, 7 languages`,
     `<span class="t-ok">[✓]</span> Open source <span class="t-d">·</span> <span class="t-w">3</span> pub.dev pkgs (160 pts) + <span class="t-w">11</span> DartNative plugins`,
-    `<span class="t-a">[!]</span> Availability <span class="t-d">·</span> open to remote roles <span class="t-d">(UTC+1)</span>`,
+    `<span class="t-a">[!]</span> Availability <span class="t-d">·</span> open to full-time & contract, remote <span class="t-d">(UTC+1)</span>`,
     ``,
     `<span class="t-ok">•</span> No issues found!`,
   ];
@@ -289,7 +289,7 @@ function settingsPage() {
     <div class="app-scroll as st">
       <div class="as-nav"><button type="button" class="as-back" data-close aria-label="Back to apps"><span class="b-ios">${SVG.back}Apps</span><span class="b-and">${SVG.arrow}</span></button><span class="as-navtitle">Settings</span></div>
       <h3 class="st-title">Settings</h3>
-      <div class="st-card st-me"><span class="st-av">K</span><div><b>Kluivert Edegware</b><span>Mobile app engineer · open to remote roles</span></div></div>
+      <div class="st-card st-me"><span class="st-av">K</span><div><b>Kluivert Edegware</b><span>Senior mobile engineer · open to full-time & contract</span></div></div>
       <div class="st-h">Display</div>
       <div class="st-card">
         ${row("Dark mode", toggle("theme", root.dataset.theme !== "light"))}
@@ -590,7 +590,7 @@ document.addEventListener("click", (e) => { const b = e.target.closest("[data-la
 // ---------------------------------------------------------------- README tab
 $("#readme").innerHTML = `
   <h3># Kluivert Edegware</h3>
-  <p>Mobile app engineer in Rivers, Nigeria, working remotely. Six years of Flutter and native Android across fintech,
+  <p>Senior mobile engineer in Rivers, Nigeria (UTC+1), working remotely. Six years of Flutter and native Android across fintech,
   EV charging, property, schools and boat marketplaces.</p>
   <h4>## how I work</h4>
   <ul>
@@ -641,7 +641,7 @@ $$(".editor-tabs [data-tab]").forEach((b) => b.addEventListener("click", () => {
       "  <span class='t-ok'>theme</span>       toggle light / dark",
       "  <span class='t-ok'>clear</span>       clear the screen",
     ].join("\n"),
-    whoami: () => "Kluivert Edegware. Mobile app engineer in Rivers, Nigeria, working remotely.\nSix years of Flutter and native Android: fintech, EV charging, property, schools and boat marketplaces.",
+    whoami: () => "Kluivert Edegware. Senior mobile engineer in Rivers, Nigeria (UTC+1), working remotely. Open to full-time roles and contracts.\nSix years of Flutter and native Android: fintech, EV charging, property, schools and boat marketplaces.",
     contact: () => [
       `email     ${link("mailto:edkluivert@gmail.com", "edkluivert@gmail.com")}`,
       `github    ${link("https://github.com/edkluivert", "github.com/edkluivert")}`,
