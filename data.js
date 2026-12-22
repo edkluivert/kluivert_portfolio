@@ -130,7 +130,7 @@ window.PACKAGES = [
 
 window.JOBS = [
   { co: "Funkash", role: "Senior Software Mobile Engineer", when: "May 2026 – present", where: "Remote · Nigeria", head: true,
-    body: "I own the Tharwa EV driver and operator apps end to end, from design implementation and security testing to store releases and production fixes, and keep the corporate spend platform running. Both run at a 99% crash-free rate on Android and iOS. One fix I like: a live-map direction arrow that pointed the wrong way or froze, solved by correcting the bearing calculation and retiming the marker animation." },
+    body: "I own the Tharwa EV driver and operator apps end to end, from design implementation and security testing to store releases and production fixes, and keep the corporate spend platform running. Both run at a 99% crash-free rate on Android and iOS. One fix I like: the live-map arrow always pointed one way and stopped turning when the driver stood still. I removed the tilt baked into the marker image, rotated it with the device's compass heading, and kept the last good heading when the phone reported none." },
   { co: "Funkash", role: "Mobile App Developer", when: "May 2025 – Jan 2026", where: "Remote · Nigeria",
     body: "I built and ran a corporate spend platform on Android and iOS, on a clean architecture and reusable component library I introduced, with payments, Firebase authentication and security hardening on sensitive flows." },
   { co: "Concept Colony", role: "Mobile App Developer · Contract", when: "Mar – Oct 2026", where: "Remote",
